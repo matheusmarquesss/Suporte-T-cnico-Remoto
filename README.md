@@ -1,3 +1,5 @@
+<img width="1365" height="716" alt="Captura de tela 2026-05-04 212953" src="https://github.com/user-attachments/assets/49a9fabf-2d6e-471d-9204-fcca94b96a74" />
+<img width="724" height="565" alt="Captura de tela 2026-05-04 212727" src="https://github.com/user-attachments/assets/04fae2d0-f946-4858-9f30-71505a2262fc" />
 ---
 
 ## 🧪 Testes
